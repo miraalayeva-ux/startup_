@@ -1,0 +1,40 @@
+/* The Grid Container */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Space between cards */
+  margin-top: 50px;
+}
+
+/* Individual Card */
+.card {
+  flex-basis: 300px;
+  flex-grow: 1;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border: 1px solid #eee; /* Very subtle border */
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #333; /* Darkens on hover for that "pro" feel */
+}
+
+/* Image inside the card */
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover; /* Keeps the photo from looking squashed */
+}
+
+/* Text inside the card */
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin: 0;
+}

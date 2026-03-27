@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  flex-direction: column; /* Stacks Logo on top of Menu */
+  align-items: center;
+  padding: 30px 0;
+}
+
+.navbar .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  letter-spacing: 4px;
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none; /* This removes the bullet points! */
+  padding: 0;
+  margin: 0;
+}
+
+.navbar li {
+  margin: 0 15px; /* Spacing between menu items */
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #888;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #333;
+}
